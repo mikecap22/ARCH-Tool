@@ -45,4 +45,5 @@ Leverage Lens: Where is the smallest move with the biggest impact?
 Amplification Lens: What will AI accelerate (clarity or chaos)?
 
 Author: Michael Cappello
-Designed for system designers who prefer grit over fluff. Use it as a guide; not a cage.
+
+***Designed for system designers who prefer grit over fluff. Use it as a guide; not a cage.***
